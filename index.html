@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessibility  Timeline</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend+Tera&family=Quintessential&display=swap" rel="stylesheet">
+<base target="_blank">
+<base target="_blank">
+</head>
+
+<body>
+  <video autoplay muted loop playsinline id="video-bg">
+    <source src="video1.mp4" type="video/mp4">
+  </video>
+  <div id="image-bg"></div>
+  
+
+  <nav>
+    <div class="nav-toggles">
+      <span id="micToggle" class="theme-toggle" title="Voice Control">🎙️</span>
+      <span id="boldToggle"  class="theme-toggle" title="Toggle Bold Text">𝗕</span>
+      <span id="customFontToggle" class="theme-toggle" title="Toggle Lexend Font">T</span>
+    </div>
+    <div class="nav-links">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#facts"   class="nav-link">Facts</a>
+      <a href="#past"    class="nav-link">Past</a>
+      <a href="#present" class="nav-link">Present</a>
+      <a href="#future"  class="nav-link">Future</a>
+    </div>
+  </nav>
+
+  <div id="sideNav">
+  <a href="#home"    class="dot active" data-section-id="#home"></a>
+  <a href="#facts"   class="dot" data-section-id="#facts"></a>
+  <a href="#past"    class="dot" data-section-id="#past"></a>
+  <a href="#present" class="dot" data-section-id="#present"></a>
+  <a href="#future"  class="dot" data-section-id="#future"></a>
+</div>
+
+
+  <section id="home">
+    <h1>The Evolution of Accessibility</h1>
+    <hp>Discover how inclusive design has transformed over time, breaking barriers and building a world where every individual regardless of ability can participate, connect, and thrive seamlessly.</hp>
+    <button class="next-btn" data-next-section="#facts">Start Exploring</button>
+  </section>
+
+  <section id="facts">
+    <h1>Facts That Shaped Innovation</h1>
+    <div class="cards-container">
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="image8.jpg" alt="Colour Blind">
+          </div>
+          <div class="flip-card-back">
+            <h3>DID YOU KNOW</h3>
+            <p>Roughly 1 in 12 men and 1 in 200 women are colorblind — meaning millions of users might not see buttons, links, or status colors as you intend. Even simple things like using red for “error” and green for “success” can be invisible to them.</p>
+            <span class="speaker-icon">🔊</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="image9.png" alt="Neurodivergent People">
+          </div>
+          <div class="flip-card-back">
+            <h3>DID YOU KNOW</h3>
+            <p>Neurodivergent People Make Up About 15 to 20% of the World’s Population That includes autism, ADHD, dyslexia, dyspraxia, and more meaning roughly 1 in 5 people think, learn, and process information differently than what’s considered “typical.”.</p>
+            <span class="speaker-icon">🔊</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="image10.png" alt="Sign language">
+          </div>
+          <div class="flip-card-back">
+            <h3>DID YOU KNOW</h3>
+            <p>Sign Language Isn’t Universal There are over 300 different sign languages worldwide!
+For example, American Sign Language (ASL) and British Sign Language (BSL) are totally different even though both countries speak English.
+</p>
+            <span class="speaker-icon">🔊</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="next-btn" data-next-section="#past">Into History</button>
+  </section>
+
+<section id="past">
+  <h1 class="reveal">Foundations of Inclusivity</h1>
+
+  <div class="alt-layout">
+    <div class="row reveal">
+      <div class="text">
+        <h2>Acoustic and Early Electric Hearing Aids</h2>
+        <p>Before batteries and electronics, people used ear trumpets—cone-shaped tubes that funneled sound into the ear. In the 1910s, Western Electric created the first carbon hearing aids using telephone parts. Though large and worn around the neck, they helped partially deaf people hear speech for the first time—paving the way for modern brands like Beltone and Siemens.</p>
+      </div>
+      <img src="image11.png" alt="Old accessibility tools">
+    </div>
+
+    <div class="row reverse reveal">
+      <div class="text">
+        <h2>Tactile and Mechanical Timepieces</h2>
+        <p>Before talking watches, blind users relied on tactile clocks with raised dots and movable hands they could feel. By the 1930s, mechanical talking clocks could announce time aloud using phonograph-like parts. These designs became the ancestors of today’s vibration and talking smartwatches.</p>
+      </div>
+      <img src="image12.jpg" alt="Early assistive devices">
+    </div>
+
+    <div class="row reveal">
+      <div class="text">
+        <h2>The VODER — The First Machine That Spoke Like a Human</h2>
+        <p>Created by Homer Dudley at Bell Labs, the VODER was the first machine that could create human-like speech. Instead of recordings, it used circuits and keys to mimic the human voice—an early form of text-to-speech technology. This invention showed that machines could truly give voice to the voiceless.</p>
+      </div>
+      <img src="image13.jpg" alt="Inclusive innovation progress">
+    </div>
+  </div>
+
+  <button class="next-btn" data-next-section="#present">See the Present</button>
+</section>
+
+
+  <section id="present">
+    <video class="bg-video" autoplay muted loop playsinline>
+  <source src="video4.mp4" type="video/mp4">
+</video>
+    <h1>Today’s Tools for Everyone</h1>
+    <div class="carousel-container">
+      <div class="carousel-track">
+        <div class="carousel-item">
+          <img src="image14.png" alt="Screen Readers">
+          <div>
+            <h3>Screen Readers</h3>
+            <p>creen readers like JAWS (Job Access With Speech), NVDA (NonVisual Desktop Access), and Apple’s VoiceOver convert on-screen text into speech or Braille output. They read everything from buttons to web pages aloud, helping visually impaired users browse, work, and navigate the digital world independently. These tools turn digital information into an audio experience making screens accessible to everyone.</p>
+            <span class="speaker-icon">🔊</span>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="image15.png" alt="Wearable Haptics">
+          <div>
+            <h3>Wearable Haptics</h3>
+            <p>Wearable haptic devices transform sound and visual cues into vibrations that users can feel. Tools like the Neosensory Buzz bracelet and SoundShirt by CuteCircuit vibrate in sync with music, voices, or environmental sounds. For Deaf and hard-of-hearing users, these devices open a whole new sensory experience allowing them to literally feel sound and stay aware of their surroundings through touch.</p>
+            <span class="speaker-icon">🔊</span>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="image17.jpg" alt="Wearable Exoskeletons for Mobility ImpairmentsI">
+          <div>
+            <h3>Wearable Exoskeletons for Mobility ImpairmentsI</h3>
+            <p>Wearable exoskeletons are robotic suits designed to help people with mobility impairments walk, run, or even climb stairs. These full-body systems support movement by responding to muscle or neural signals, offering freedom and independence to those with paralysis or spinal injuries. Companies like Ekso Bionics, SuitX, and Hyundai Robotics are leading the way in developing exoskeletons that turn mobility challenges into new possibilities.</p>
+            <span class="speaker-icon">🔊</span>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-buttons">
+        <button id="prev">&#8592;</button>
+        <button id="next">&#8594;</button>
+      </div>
+    </div>
+    <button class="next-btn" data-next-section="#future">Imagine the Future</button>
+  </section>
+
+  <section id="future">
+    <video class="bg-video" autoplay muted loop playsinline>
+  <source src="video3.mp4" type="video/mp4">
+</video>
+    <h1>Tomorrow’s Tech for Everyone</h1>
+    <div class="three-column-grid">
+      <div class="feature-card">
+        <img src="image16.png" alt="Brain-Computer Interfaces">
+        <h3>Brain-Computer Interfaces</h3>
+        <p>Brain-Computer Interfaces (BCIs) redefine accessibility by allowing people to control technology using only their thoughts. Projects like Neuralink, CTRL-Labs, and BrainGate connect the brain’s neural signals to computers, enabling users with paralysis or severe mobility impairments to type, speak, or control devices without physical movement. BCIs are paving the way for a world where thought becomes a primary form of communication.</p>
+        <span class="speaker-icon">🔊</span>
+        <a href="https://www.techtarget.com/whatis/definition/brain-computer-interface-BCI#:~:text=Published:%20Feb%2010%2C%202025,something%20in%20their%20external%20environment." class="explore-btn">Explore More</a>
+      </div>
+      <div class="feature-card">
+        <img src="image18.jpg" alt="Neural Prosthetics & Augmented Senses">
+        <h3>Neural Prosthetics & Augmented Senses</h3>
+        <p>Neural prosthetics are implants or wearable devices that aim to restore or enhance human senses. From artificial retinas that bring back partial vision, to AI-powered cochlear implants that improve hearing, and even smell or taste sensors for sensory loss these technologies make once-lost senses functional again. Innovations like Second Sight’s Argus II retinal implant are proving that accessibility can extend beyond aid into true sensory restoration</p>
+        <span class="speaker-icon">🔊</span>
+        <a href="https://www.tomorrow.bio/post/the-bionic-connection-how-neuroprosthetics-link-mind-and-machine-2023-06-4570078061-neuroscience#:~:text=Understanding%20Neuroprosthetics,neurons%20in%20response%20to%20stimuli." class="explore-btn">Explore More</a>
+      </div>
+      <div class="feature-card">
+        <img src="image19.png" alt="Neural Voice Synthesis">
+        <h3>Neural Voice Synthesis</h3>
+        <p>Neural voice synthesis technology gives people with speech impairments the ability to create and use personalized, natural sounding voices. AI models analyze speech patterns to reproduce an individual’s tone and rhythm, even if they can no longer speak physically. Google’s Project Euphonia is a leading example, helping users preserve their unique voices and communicate in a way that feels deeply personal and authentic.</p>
+        <span class="speaker-icon">🔊</span>
+        <a href="https://murf.ai/blog/neural-text-to-speech#:~:text=NTTS%20is%20a%20type%20of,language%20learning%20tools%2C%20among%20others." class="explore-btn">Explore More</a>
+      </div>
+    </div>
+    <button class="next-btn" data-next-section="#home">Return to Home</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
